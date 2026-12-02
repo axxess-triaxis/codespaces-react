@@ -13,7 +13,8 @@ A React starter app for GitHub Codespaces. This repository is GitHub's
 
 ## Quickstart
 
-Needs Node.js and npm. In a Codespace, `.devcontainer/devcontainer.json` runs `npm install` and then
+Needs Node.js `^20.19.0 || >=22.12.0` (the `engines` field of `vite` 8.0.12 in `package-lock.json`)
+and npm. Tested with Node 24.18.0. In a Codespace, `.devcontainer/devcontainer.json` runs `npm install` and then
 `npm start`, and forwards port 3000.
 
 ```bash
@@ -22,7 +23,8 @@ npm start        # Vite dev server on http://localhost:3000
 ```
 
 `npm start` sets `BROWSER=none WDS_SOCKET_PORT=0` with POSIX shell syntax, so it works in a Codespace,
-Linux, macOS or Git Bash. In PowerShell or cmd, run `npx vite --port 3000` instead.
+Linux or macOS. On Windows npm runs scripts with `cmd.exe` by default, even from Git Bash or
+PowerShell, so run `npx vite --port 3000` instead.
 
 ## Scripts
 
